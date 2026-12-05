@@ -1,5 +1,14 @@
 const BLOG_POSTS = [
   {
+    title: "Students Ke Liye 5 Best Free AI Tools (2026 Complete Guide)",
+    url: "students-ke-liye-5-best-free-ai-tools-2026.html",
+    image: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80",
+    category: "Education & AI",
+    excerpt: "2026 mein college aur competitive exams ki taiyari karne wale students ke liye 5 sabse behtareen free AI tools jo notes aur study ko aasan bana dein.",
+    date: "5 Dec 2026",
+    readTime: "6 min read"
+  },
+  {
     title: "WhatsApp Business Automation Se Local Dukaan Ki Sale Kaise Badhayein (2026 Guide)",
     url: "whatsapp-business-automation-se-sale-kaise-badhayein-2026.html",
     image: "https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=800&q=80",
@@ -29,4 +38,3 @@ const BLOG_POSTS = [
 ];
 
 displayPosts(BLOG_POSTS);
-      
