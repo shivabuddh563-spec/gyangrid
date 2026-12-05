@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shivabuddh563-spec.github.io/gyangrid/sitemap.xml
