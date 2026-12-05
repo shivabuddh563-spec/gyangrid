@@ -5,6 +5,18 @@ const SITE_CONFIG = {
     author: "Sevaram",
     email: "contact@gyangrid.in"
 };
+const BLOG_POSTS = [
+  {
+    title: "Bina Coding Ke AI Se Website Kaise Banayein (2026 Complete Guide)",
+    url: "bina-coding-ke-ai-se-website-kaise-banayein-2026.html",
+    image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=800&q=80",
+    category: "AI & Web Dev",
+    excerpt: "2026 mein bina coding sikhe AI tools aur free hosting ki madad se apni professional website kaise banayein? Janein poora step-by-step tareeka.",
+    date: "5 Dec 2026",
+    readTime: "5 min read"
+  },
+  // यहाँ आपकी पुरानी पहली पोस्ट वैसे ही रहेगी...
+];
 
 const BLOG_POSTS = [
     {
