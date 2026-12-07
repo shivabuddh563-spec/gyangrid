@@ -2,7 +2,7 @@ const BLOG_POSTS = [
   {
     title: "AI Se Viral Photo Kaise Banayein: Top Trending AI Prompts (2026 Complete Guide)",
     url: "ai-se-viral-photo-kaise-banayein-best-prompts-2026.html",
-    image: "https://images.unsplash.com/photo-1686191128892-3b37add4c844?auto=format&fit=crop&w=800&q=80",
+    image: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=80",
     category: "Viral AI Trends",
     excerpt: "2026 mein free AI tools se realistic 3D portrait, cinematic photos aur social media ke liye viral images kaise banayein? Copy-paste karein best AI prompts.",
     date: "7 Dec 2026",
@@ -47,3 +47,4 @@ const BLOG_POSTS = [
 ];
 
 displayPosts(BLOG_POSTS);
+    
