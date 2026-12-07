@@ -1,4 +1,26 @@
 const BLOG_POSTS = [
+    {
+    title: "How to Use Google NotebookLM for Students & Research in 2026 (Complete Free Guide)",
+    url: "how-to-use-google-notebooklm-for-students-2026.html",
+    image: "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=80",
+    bannerTag: "FREE AI STUDY TOOL",
+    bannerText: "GOOGLE NOTEBOOKLM GUIDE 2026",
+    category: "AI Study & Productivity",
+    excerpt: "Learn how to use Google NotebookLM for free in 2026 to summarize PDFs, generate AI podcast audio overviews, and create instant exam study guides.",
+    date: "7 Dec 2026",
+    readTime: "6 min read"
+  },
+  {
+    title: "How to Build a Website With AI Without Coding in 2026 (Free Tools & Steps)",
+    url: "how-to-build-a-website-with-ai-without-coding-2026.html",
+    image: "https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=800&q=80",
+    bannerTag: "NO-CODE AI 2026",
+    bannerText: "BUILD APPS WITHOUT CODING",
+    category: "No-Code AI Web Dev",
+    excerpt: "Discover how to build and launch a complete website without coding in 2026 using free AI website builders like Lovable, Bolt.new, and GitHub Pages.",
+    date: "7 Dec 2026",
+    readTime: "7 min read"
+  },
   {
     title: "ChatGPT vs Gemini vs Claude vs Perplexity: Which AI Is Best in 2026?",
     url: "chatgpt-vs-gemini-vs-claude-vs-perplexity-2026.html",
