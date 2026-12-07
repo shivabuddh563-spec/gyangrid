@@ -1,8 +1,17 @@
 const BLOG_POSTS = [
   {
+    title: "7 Best Free AI Video Generators in 2026 (No Watermark & High Quality)",
+    url: "best-free-ai-video-generators-no-watermark-2026.html",
+    image: "https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=800&q=80",
+    category: "Viral AI Video Tools",
+    excerpt: "Create realistic AI videos from text and images for free in 2026. Compare the top 7 free AI video generators for YouTube, Shorts, and Reels.",
+    date: "7 Dec 2026",
+    readTime: "6 min read"
+  },
+  {
     title: "How to Make Money With Free AI Tools in 2026: 7 Proven Side Hustles",
     url: "how-to-make-money-with-free-ai-tools-2026.html",
-    image: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=800&q=80",
+    image: "https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?auto=format&fit=crop&w=800&q=80",
     category: "Global Online Income",
     excerpt: "Discover 7 practical ways to make money online using free AI tools in 2026—from freelance web design and content services to digital products.",
     date: "7 Dec 2026",
@@ -20,7 +29,7 @@ const BLOG_POSTS = [
   {
     title: "7 Best Free AI Agents & Productivity Tools to Automate Your Work in 2026",
     url: "best-free-ai-agents-productivity-tools-2026.html",
-    image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=800&q=80",
+    image: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=800&q=80",
     category: "Global AI & Tech",
     excerpt: "Discover the top 7 free AI agents and productivity tools in 2026 that automate research, coding, writing, and daily tasks to save hours every week.",
     date: "7 Dec 2026",
@@ -56,7 +65,7 @@ const BLOG_POSTS = [
   {
     title: "Bina Coding Ke AI Se Website Kaise Banayein (2026 Complete Guide)",
     url: "bina-coding-ke-ai-se-website-kaise-banayein-2026.html",
-    image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=800&q=80",
+    image: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80",
     category: "AI & Web Dev",
     excerpt: "2026 mein bina coding sikhe AI tools aur free hosting ki madad se apni professional website kaise banayein? Janein poora step-by-step tareeka.",
     date: "5 Dec 2026",
@@ -65,7 +74,7 @@ const BLOG_POSTS = [
   {
     title: "Free AI Tools Se Paise Kaise Kamayein 2026 (आसान और असली तरीके)",
     url: "free-ai-tools-se-paise-kaise-kamayein-2026.html",
-    image: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=800&q=80",
+    image: "https://images.unsplash.com/photo-1553729459-efe14ef6055d?auto=format&fit=crop&w=800&q=80",
     category: "Online Earning",
     excerpt: "2026 mein free AI tools ka sahi istemal karke content writing, web design aur freelancing se ghar baithe paise kaise kamayein?",
     date: "5 Dec 2026",
