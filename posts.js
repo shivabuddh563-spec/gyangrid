@@ -1,5 +1,23 @@
 const BLOG_POSTS = [
   {
+    title: "7 Best Free AI Agents & Productivity Tools to Automate Your Work in 2026",
+    url: "best-free-ai-agents-productivity-tools-2026.html",
+    image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=800&q=80",
+    category: "Global AI & Tech",
+    excerpt: "Discover the top 7 free AI agents and productivity tools in 2026 that automate research, coding, writing, and daily tasks to save hours every week.",
+    date: "7 Dec 2026",
+    readTime: "6 min read"
+  },
+  {
+    title: "ChatGPT Kaise Use Karein: 10 Secret Tricks Jo 99% Log Nahi Jaante (2026 Guide)",
+    url: "chatgpt-kaise-use-karein-secret-tips-2026.html",
+    image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=800&q=80",
+    category: "AI Mastery",
+    excerpt: "2026 mein ChatGPT ka sahi istemal kaise karein? Janein 10 aisi smart tricks aur prompts jinse aap apni padhai aur kaam ko 10x tez kar sakte hain.",
+    date: "7 Dec 2026",
+    readTime: "7 min read"
+  },
+  {
     title: "AI Se Viral Photo Kaise Banayein: Top Trending AI Prompts (2026 Complete Guide)",
     url: "ai-se-viral-photo-kaise-banayein-best-prompts-2026.html",
     image: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=80",
@@ -47,4 +65,3 @@ const BLOG_POSTS = [
 ];
 
 displayPosts(BLOG_POSTS);
-    
