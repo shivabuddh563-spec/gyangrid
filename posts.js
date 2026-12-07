@@ -1,4 +1,28 @@
 const BLOG_POSTS = [
+     {
+    title: "How to Fix a Hanging or Slow Android Phone & Laptop in 2026 (10 Fast Tricks)",
+    url: "how-to-speed-up-slow-android-phone-laptop-2026.html",
+    image: "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=80",
+    bannerTag: "TECH TROUBLESHOOTING",
+    bannerText: "FIX SLOW PHONE & LAPTOP",
+    category: "Tech Tips & Fixes",
+    excerpt: "Is your Android phone or Windows laptop lagging and hanging? Follow these 10 proven, free troubleshooting steps in 2026 to make any slow device run fast again.",
+    date: "7 Dec 2026",
+    readTime: "6 min read"
+  },
+  {
+    title: "5 Best Free AI Translators for PDFs, Text & Videos in 2026 (Accurate & Natural)",
+    url: "best-free-ai-translators-for-documents-videos-2026.html",
+    image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80",
+    bannerTag: "AI TRANSLATION 2026",
+    bannerText: "5 BEST FREE AI TRANSLATORS",
+    category: "Global AI Productivity",
+    excerpt: "Compare the 5 best free AI translation tools in 2026—including DeepL, Google Gemini, and ChatGPT—to translate documents, websites, and videos accurately.",
+    date: "7 Dec 2026",
+    readTime: "6 min read"
+  },
+    
+    
     {
     title: "How to Use Google NotebookLM for Students & Research in 2026 (Complete Free Guide)",
     url: "how-to-use-google-notebooklm-for-students-2026.html",
