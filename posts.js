@@ -2,7 +2,7 @@ const BLOG_POSTS = [
   {
     title: "7 Best Free AI Video Generators in 2026 (No Watermark & High Quality)",
     url: "best-free-ai-video-generators-no-watermark-2026.html",
-    image: "https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=800&q=80",
+    image: "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=800&q=80",
     category: "Viral AI Video Tools",
     excerpt: "Create realistic AI videos from text and images for free in 2026. Compare the top 7 free AI video generators for YouTube, Shorts, and Reels.",
     date: "7 Dec 2026",
