@@ -1,5 +1,27 @@
 const BLOG_POSTS = [
-     {
+       {
+    title: "7 Best Free AI Resume Builders & Cover Letter Generators in 2026 (ATS-Friendly)",
+    url: "best-free-ai-resume-builders-cover-letter-generators-2026.html",
+    image: "https://images.unsplash.com/photo-1586281380349-632531db7ed4?auto=format&fit=crop&w=800&q=80",
+    bannerTag: "CAREER & JOB AI 2026",
+    bannerText: "7 BEST FREE AI RESUME BUILDERS",
+    category: "Career & AI Productivity",
+    excerpt: "Create an ATS-friendly resume and tailored cover letter for free in 2026. Compare the 7 best free AI resume builders with copy-paste prompts and PDF export tips.",
+    date: "8 Dec 2026",
+    readTime: "7 min read"
+  },
+  {
+    title: "How to Remove Background from Any Image or Video for Free Using AI in 2026",
+    url: "remove-background-image-video-free-ai-2026.html",
+    image: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=80",
+    bannerTag: "FREE AI DESIGN TOOLS",
+    bannerText: "REMOVE PHOTO & VIDEO BACKGROUND",
+    category: "AI Photo & Video Tools",
+    excerpt: "Learn how to remove backgrounds from photos and videos for free in 2026 with zero watermarks using the best free AI background remover tools on mobile and PC.",
+    date: "8 Dec 2026",
+    readTime: "7 min read"
+  },
+  {
     title: "How to Fix a Hanging or Slow Android Phone & Laptop in 2026 (10 Fast Tricks)",
     url: "how-to-speed-up-slow-android-phone-laptop-2026.html",
     image: "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=80",
