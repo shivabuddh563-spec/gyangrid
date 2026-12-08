@@ -1,5 +1,27 @@
 const BLOG_POSTS = [
-        {
+         {
+    title: "15 Best ChatGPT & Gemini Prompts for Excel & Google Sheets in 2026 (Copy-Paste Formulas)",
+    url: "best-chatgpt-gemini-prompts-for-excel-google-sheets-2026.html",
+    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80",
+    bannerTag: "EXCEL & SHEETS AI 2026",
+    bannerText: "15 AI PROMPTS FOR EXCEL & SHEETS",
+    category: "Office Productivity & Data AI",
+    excerpt: "Save hours of spreadsheet work in 2026 with these 15 copy-paste ChatGPT and Google Gemini prompts for Excel formulas, XLOOKUP, COUNTIF, pivot tables, and data cleanup.",
+    date: "8 Dec 2026",
+    readTime: "8 min read"
+  },
+  {
+    title: "How to Compress PDF & Images Without Losing Quality for Free in 2026 (Under 100KB)",
+    url: "how-to-compress-pdf-images-without-losing-quality-free-2026.html",
+    image: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=80",
+    bannerTag: "FREE FILE TOOLS 2026",
+    bannerText: "COMPRESS PDF & IMAGES FREE",
+    category: "Daily Web Utilities",
+    excerpt: "Reduce PDF and JPG/PNG image file size under 100KB or 1MB for free in 2026 without blurry text. Compare the 6 best browser tools for exam forms, resumes, and websites.",
+    date: "8 Dec 2026",
+    readTime: "7 min read"
+  },
+ {
     title: "7 Best Free AI Voice Generators & Text-to-Speech Tools in 2026 (Natural Human Voices)",
     url: "best-free-ai-voice-generators-text-to-speech-2026.html",
     image: "https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=800&q=80",
