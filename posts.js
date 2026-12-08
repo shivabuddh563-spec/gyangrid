@@ -1,5 +1,12 @@
 const BLOG_POSTS = [
-         {
+          {
+    title: "7 Best Free AI Meeting Note-Takers & Auto-Summary Tools (2027 Guide)",
+    url: "best-free-ai-meeting-note-takers-2027.html",
+    category: "AI Productivity",
+    date: "2026-12-08",
+    excerpt: "Compare the 7 best free AI meeting note-takers and auto-transcription tools for Zoom, Google Meet, and Microsoft Teams in 2027."
+  },
+ {
     title: "How to Check If Text or an Image Was Made by AI in 2026 (7 Best Free AI Detectors)",
     url: "best-free-ai-content-image-detectors-2026.html",
     image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80",
