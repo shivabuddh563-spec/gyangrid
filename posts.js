@@ -1,5 +1,27 @@
 const BLOG_POSTS = [
-       {
+        {
+    title: "7 Best Free AI Voice Generators & Text-to-Speech Tools in 2026 (Natural Human Voices)",
+    url: "best-free-ai-voice-generators-text-to-speech-2026.html",
+    image: "https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=800&q=80",
+    bannerTag: "AI VOICE & AUDIO 2026",
+    bannerText: "7 BEST FREE AI VOICE GENERATORS",
+    category: "AI Creator Tools",
+    excerpt: "Discover the 7 best free AI voice generators and realistic text-to-speech tools in 2026 for YouTube videos, podcasts, presentations, and audiobooks.",
+    date: "8 Dec 2026",
+    readTime: "7 min read"
+  },
+  {
+    title: "How to Transcribe Audio & Video to Text for Free Using AI in 2026 (Accurate & Fast)",
+    url: "how-to-transcribe-audio-video-to-text-free-ai-2026.html",
+    image: "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=800&q=80",
+    bannerTag: "FREE SPEECH-TO-TEXT AI",
+    bannerText: "AUDIO & VIDEO TO TEXT FREE",
+    category: "AI Audio & Productivity",
+    excerpt: "Convert MP3 audio, voice notes, lectures, and YouTube videos into accurate text for free in 2026 using the best AI transcription tools on mobile and PC.",
+    date: "8 Dec 2026",
+    readTime: "7 min read"
+  }, 
+  {
     title: "7 Best Free AI Resume Builders & Cover Letter Generators in 2026 (ATS-Friendly)",
     url: "best-free-ai-resume-builders-cover-letter-generators-2026.html",
     image: "https://images.unsplash.com/photo-1586281380349-632531db7ed4?auto=format&fit=crop&w=800&q=80",
