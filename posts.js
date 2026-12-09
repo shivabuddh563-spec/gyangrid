@@ -1,18 +1,22 @@
-const BLOG_POSTS = [
-        {
+const BLOG_POSTS = [    
+     {
     title: "How to Humanize AI Text & Make ChatGPT Sound Natural (2027 Guide)",
     url: "how-to-humanize-ai-text-sound-natural-2027.html",
     category: "AI Writing & Editing",
     date: "2026-12-09",
+    readTime: "6 min read",
+    image: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='420' viewBox='0 0 800 420'%3E%3Crect width='800' height='420' fill='%230f172a'/%3E%3Ctext x='50%25' y='46%25' dominant-baseline='middle' text-anchor='middle' fill='%2338bdf8' font-family='sans-serif' font-size='34' font-weight='bold'%3EHumanize AI Text%3C/text%3E%3Ctext x='50%25' y='60%25' dominant-baseline='middle' text-anchor='middle' fill='%23cbd5e1' font-family='sans-serif' font-size='22'%3E7 Proven Editing Rules (2027)%3C/text%3E%3C/svg%3E",
     excerpt: "Learn 7 proven ways to edit ChatGPT and Gemini drafts so they sound natural, clear, and human-written in 2027."
   },
- {
+  {
     title: "7 Best Free AI Meeting Note-Takers & Auto-Summary Tools (2027 Guide)",
     url: "best-free-ai-meeting-note-takers-2027.html",
     category: "AI Productivity",
     date: "2026-12-08",
+    readTime: "6 min read",
+    image: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='420' viewBox='0 0 800 420'%3E%3Crect width='800' height='420' fill='%230f172a'/%3E%3Ctext x='50%25' y='46%25' dominant-baseline='middle' text-anchor='middle' fill='%2338bdf8' font-family='sans-serif' font-size='34' font-weight='bold'%3EAI Meeting Note-Takers%3C/text%3E%3Ctext x='50%25' y='60%25' dominant-baseline='middle' text-anchor='middle' fill='%23cbd5e1' font-family='sans-serif' font-size='22'%3E7 Free Auto-Summary Tools (2027)%3C/text%3E%3C/svg%3E",
     excerpt: "Compare the 7 best free AI meeting note-takers and auto-transcription tools for Zoom, Google Meet, and Microsoft Teams in 2027."
-  },
+  },     
  {
     title: "How to Check If Text or an Image Was Made by AI in 2026 (7 Best Free AI Detectors)",
     url: "best-free-ai-content-image-detectors-2026.html",
