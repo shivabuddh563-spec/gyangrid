@@ -1,5 +1,12 @@
 const BLOG_POSTS = [
-          {
+        {
+    title: "How to Humanize AI Text & Make ChatGPT Sound Natural (2027 Guide)",
+    url: "how-to-humanize-ai-text-sound-natural-2027.html",
+    category: "AI Writing & Editing",
+    date: "2026-12-09",
+    excerpt: "Learn 7 proven ways to edit ChatGPT and Gemini drafts so they sound natural, clear, and human-written in 2027."
+  },
+ {
     title: "7 Best Free AI Meeting Note-Takers & Auto-Summary Tools (2027 Guide)",
     url: "best-free-ai-meeting-note-takers-2027.html",
     category: "AI Productivity",
