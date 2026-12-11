@@ -1,5 +1,16 @@
 const BLOG_POSTS = [    
-    {
+     {
+    title: "7 Best Free AI Invoice & Tax Tracker Tools for US Freelancers (2027 Guide)",
+    url: "best-free-ai-invoice-tax-tools-freelancers-us-2027.html",
+    image: "https://images.unsplash.com/photo-1554224154-26032ffc0d07?auto=format&fit=crop&w=800&q=80",
+    bannerTag: "US 1099 & FREELANCE • FREE",
+    bannerText: "7 FREE AI INVOICE & TAX TOOLS",
+    category: "Freelance Finance & AI Tools",
+    excerpt: "Stop paying $25/month for accounting software. Compare the 7 best free AI invoice generators, receipt scanners, and tax deduction trackers for US freelancers in 2027.",
+    date: "2026-12-11",
+    readTime: "7 min read"
+  },
+ {
     title: "7 Best Free AI Grammar Checkers & Writing Assistants (2027 Guide)",
     url: "best-free-ai-grammar-checkers-writing-assistants-2027.html",
     image: "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=80",
