@@ -1,4 +1,15 @@
 const BLOG_POSTS = [
+   {
+    title: "7 Free AI Chrome Extensions That Replace Paid Subscriptions (2027 Guide)",
+    url: "best-free-ai-chrome-extensions-replace-paid-subscriptions-2027.html",
+    image: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80",
+    bannerTag: "SAVE $250+/YEAR • CHROME",
+    bannerText: "7 FREE AI CHROME EXTENSIONS",
+    category: "Browser & AI Productivity",
+    excerpt: "Stop paying $15 to $30/month for separate browser tools. Compare the 7 best free AI Chrome extensions with real daily examples that save hours in 2027.",
+    date: "12 Dec 2026",
+    readTime: "7 min read"
+  },
   {
     title: "7 Best Free AI Invoice & Tax Tracker Tools for US Freelancers (2027 Guide)",
     url: "best-free-ai-invoice-tax-tools-freelancers-us-2027.html",
