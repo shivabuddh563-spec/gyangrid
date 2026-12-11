@@ -1,5 +1,5 @@
-const BLOG_POSTS = [    
-     {
+const BLOG_POSTS = [
+  {
     title: "7 Best Free AI Invoice & Tax Tracker Tools for US Freelancers (2027 Guide)",
     url: "best-free-ai-invoice-tax-tools-freelancers-us-2027.html",
     image: "https://images.unsplash.com/photo-1554224154-26032ffc0d07?auto=format&fit=crop&w=800&q=80",
@@ -10,7 +10,7 @@ const BLOG_POSTS = [
     date: "2026-12-11",
     readTime: "7 min read"
   },
- {
+  {
     title: "7 Best Free AI Grammar Checkers & Writing Assistants (2027 Guide)",
     url: "best-free-ai-grammar-checkers-writing-assistants-2027.html",
     image: "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=80",
@@ -64,8 +64,8 @@ const BLOG_POSTS = [
     excerpt: "Compare the 7 best free AI meeting note-takers and auto-transcription tools for Zoom, Google Meet, and Microsoft Teams in 2027.",
     date: "2026-12-08",
     readTime: "6 min read"
-  },  
- {
+  },
+  {
     title: "How to Check If Text or an Image Was Made by AI in 2026 (7 Best Free AI Detectors)",
     url: "best-free-ai-content-image-detectors-2026.html",
     image: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80",
@@ -108,8 +108,8 @@ const BLOG_POSTS = [
     excerpt: "Extract text and tables from scanned PDFs, camera photos, and screenshots into editable Word (.docx) and Excel (.xlsx) files for free in 2026 using accurate AI OCR tools.",
     date: "8 Dec 2026",
     readTime: "7 min read"
-  }, 
-   {
+  },
+  {
     title: "15 Best ChatGPT & Gemini Prompts for Excel & Google Sheets in 2026 (Copy-Paste Formulas)",
     url: "best-chatgpt-gemini-prompts-for-excel-google-sheets-2026.html",
     image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80",
@@ -131,7 +131,7 @@ const BLOG_POSTS = [
     date: "8 Dec 2026",
     readTime: "7 min read"
   },
- {
+  {
     title: "7 Best Free AI Voice Generators & Text-to-Speech Tools in 2026 (Natural Human Voices)",
     url: "best-free-ai-voice-generators-text-to-speech-2026.html",
     image: "https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=800&q=80",
@@ -152,7 +152,7 @@ const BLOG_POSTS = [
     excerpt: "Convert MP3 audio, voice notes, lectures, and YouTube videos into accurate text for free in 2026 using the best AI transcription tools on mobile and PC.",
     date: "8 Dec 2026",
     readTime: "7 min read"
-  }, 
+  },
   {
     title: "7 Best Free AI Resume Builders & Cover Letter Generators in 2026 (ATS-Friendly)",
     url: "best-free-ai-resume-builders-cover-letter-generators-2026.html",
@@ -197,9 +197,7 @@ const BLOG_POSTS = [
     date: "7 Dec 2026",
     readTime: "6 min read"
   },
-    
-    
-    {
+  {
     title: "How to Use Google NotebookLM for Students & Research in 2026 (Complete Free Guide)",
     url: "how-to-use-google-notebooklm-for-students-2026.html",
     image: "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=80",
@@ -265,53 +263,8 @@ const BLOG_POSTS = [
     excerpt: "Discover the top 7 free AI agents and productivity tools in 2026 that automate research, coding, writing, and daily tasks to save hours every week.",
     date: "7 Dec 2026",
     readTime: "6 min read"
-  },
-  {
-    title: "AI Se Viral Photo Kaise Banayein: Top Trending AI Prompts (2026 Complete Guide)",
-    url: "ai-se-viral-photo-kaise-banayein-best-prompts-2026.html",
-    image: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=80",
-    category: "Viral AI Trends",
-    excerpt: "2026 mein free AI tools se realistic 3D portrait, cinematic photos aur social media ke liye viral images kaise banayein? Copy-paste karein best AI prompts.",
-    date: "7 Dec 2026",
-    readTime: "6 min read"
-  },
-  {
-    title: "Students Ke Liye 5 Best Free AI Tools (2026 Complete Guide)",
-    url: "students-ke-liye-5-best-free-ai-tools-2026.html",
-    image: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80",
-    category: "Education & AI",
-    excerpt: "2026 mein college aur competitive exams ki taiyari karne wale students ke liye 5 sabse behtareen free AI tools jo notes aur study ko aasan bana dein.",
-    date: "5 Dec 2026",
-    readTime: "6 min read"
-  },
-  {
-    title: "WhatsApp Business Automation Se Local Dukaan Ki Sale Kaise Badhayein (2026 Guide)",
-    url: "whatsapp-business-automation-se-sale-kaise-badhayein-2026.html",
-    image: "https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=800&q=80",
-    category: "Digital Business",
-    excerpt: "2026 mein WhatsApp Business ke free automation features, catalog aur quick replies ka istemal karke apni local dukaan ki sale kaise badhayein?",
-    date: "5 Dec 2026",
-    readTime: "5 min read"
-  },
-  {
-    title: "Bina Coding Ke AI Se Website Kaise Banayein (2026 Complete Guide)",
-    url: "bina-coding-ke-ai-se-website-kaise-banayein-2026.html",
-    image: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80",
-    category: "AI & Web Dev",
-    excerpt: "2026 mein bina coding sikhe AI tools aur free hosting ki madad se apni professional website kaise banayein? Janein poora step-by-step tareeka.",
-    date: "5 Dec 2026",
-    readTime: "5 min read"
-  },
-  {
-    title: "Free AI Tools Se Paise Kaise Kamayein 2026 (आसान और असली तरीके)",
-    url: "free-ai-tools-se-paise-kaise-kamayein-2026.html",
-    image: "https://images.unsplash.com/photo-1553729459-efe14ef6055d?auto=format&fit=crop&w=800&q=80",
-    category: "Online Earning",
-    excerpt: "2026 mein free AI tools ka sahi istemal karke content writing, web design aur freelancing se ghar baithe paise kaise kamayein?",
-    date: "5 Dec 2026",
-    readTime: "5 min read"
   }
 ];
 
 displayPosts(BLOG_POSTS);
-    
+       
