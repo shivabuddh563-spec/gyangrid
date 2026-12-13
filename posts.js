@@ -1,5 +1,16 @@
 const BLOG_POSTS = [
-   {
+    {
+    title: "7 Best Free AI Resume & Cover Letter Builders for US Job Seekers (2027 Guide)",
+    url: "best-free-ai-resume-builders-us-job-seekers-2027.html",
+    image: "https://images.unsplash.com/photo-1586281380349-632531db7ed4?auto=format&fit=crop&w=800&q=80",
+    bannerTag: "FREE PDF DOWNLOAD • 2027",
+    bannerText: "7 BEST FREE AI RESUME TOOLS",
+    category: "AI Career & Job Tools",
+    excerpt: "Stop paying $25/month just to download a PDF resume. Compare the 7 best free AI resume and ATS cover letter builders for US job seekers with real examples in 2027.",
+    date: "13 Dec 2026",
+    readTime: "8 min read"
+  },
+  {
     title: "7 Free AI Chrome Extensions That Replace Paid Subscriptions (2027 Guide)",
     url: "best-free-ai-chrome-extensions-replace-paid-subscriptions-2027.html",
     image: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80",
