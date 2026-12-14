@@ -1,5 +1,5 @@
 const BLOG_POSTS = [
-      {
+     {
     title: "7 Best Free AI Screen Recorders & Video Editors Without Watermark (2027)",
     url: "best-free-ai-screen-recorders-video-editors-no-watermark-2027.html",
     date: "14 Dec 2026",
@@ -8,12 +8,6 @@ const BLOG_POSTS = [
     image: "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=800&q=80",
     excerpt: "Stop paying $20/month for screen recording. Explore 7 watermark-free AI screen recorders and video editors with real-world workflow examples for 2027."
   },
-  {
-    title: "7 Best Free AI Screen Recorders & Video Editors Without Watermark (2027)",
-    url: "best-free-ai-screen-recorders-video-editors-no-watermark-2027.html",
-    date: "14 Dec 2026",
-    category: "AI Video & Creator Tools",
-    excerpt: "Stop paying $20/month for screen recording. Explore 7 watermark-free AI screen recorders and video editors with real-wor
   {
     title: "7 Best Free AI Resume & Cover Letter Builders for US Job Seekers (2027 Guide)",
     url: "best-free-ai-resume-builders-us-job-seekers-2027.html",
