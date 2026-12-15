@@ -1,5 +1,16 @@
 const BLOG_POSTS = [
-     {
+       {
+    title: "7 Best Free AI Study Tools & Flashcard Generators for Students (2027 Guide)",
+    url: "best-free-ai-study-tools-flashcard-generators-students-2027.html",
+    image: "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=80",
+    bannerTag: "FREE STUDENT AI • 2027",
+    bannerText: "7 FREE AI STUDY TOOLS",
+    category: "AI Study & Productivity",
+    excerpt: "Stop paying $20/month for study apps. Compare the 7 best free AI study tools, PDF-to-flashcard generators, and quiz makers with real student examples for 2027.",
+    date: "2026-12-15",
+    readTime: "7 min read"
+  },
+  {
     title: "7 Best Free AI Screen Recorders & Video Editors Without Watermark (2027)",
     url: "best-free-ai-screen-recorders-video-editors-no-watermark-2027.html",
     date: "14 Dec 2026",
